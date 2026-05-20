@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="mike.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  
+        <div class="auth">
+        <div id="loginpage">
+              <h1>LOGIN PAGE</h1>
+               <p id="message"></p>
+             <p id="fill"><strong>Please fill the following filleds to login:</strong></p>
+            <input type="email" id="loginemail" placeholder="email eg mike@gmail.com" required>
+            <br>
+            <input type="password" id="loginpassword" placeholder="enter your password" required>
+            <i class="fa-solid fa-lock"></i>
+            <br>
+            <button type="button" onclick="loginUser()" >login</button>
+            <br><br>
+            <button type="button" onclick="goToForgotPinPage()">forgot secret?</button>
+            <br>
+            <p id="noacc">if don't have an account:</p>
+             <button type="button" onclick="goToRegisterPage()">Register</button>
+            </div>
+           
+        <div id="Registerpage"> 
+            <input type="email" id="registeremail" placeholder="email eg mike@gmail.com" required>
+            <br><br>
+            <input type="password" id="registerpassword" placeholder="enter your password" required>
+             <i class="fa-solid fa-lock"></i>
+            <br><br>
+            <input type="password" id="confirmpassword" placeholder="enter your password" required>
+             <i class="fa-solid fa-lock"></i>
+            <br><br>
+            <button type="button" onclick="goToOTPPage()">Register</button>
+        </div>
+    
+        <br>
+
+        <div id="OTPpage">
+            <input type="number" id="phone" placeholder="enter phone number">
+            <br>
+             <button type="button" onclick="sendOTP()">Send OTP</button>
+             <br>
+            <input type="number" id="verifyotp" placeholder="enter otp received" required>
+            <br>   
+            <button type="button" onclick="verifyOTP()">Verify OTP</button>
+        </div>  
+        <br> 
+        <div id="Forgotpinpage">
+           <input type="password" id="nopassword" placeholder="enter your password">
+             <i class="fa-solid fa-lock"></i>
+            <br><br>
+            <input type="password" id="noconfirm" placeholder="enter your password" >
+             <i class="fa-solid fa-lock"></i>
+             <br><br>
+              <button type="button" onclick="verifyPassKey()">send</button>
+        </div>
+
+        <div id="Websitepage">
+            <h1>GADGET ZONE SHOP</h1>
+            <div id="cartbox">
+
+    <h2>Shopping Cart</h2>
+
+    <ul id="cartitems"></ul>
+
+    <h3>
+        Total: Ksh
+        <span id="total">0</span>
+    </h3>
+
+    <button onclick="placeOrder()">
+        Place Order
+    </button>
+    </div>
+     <img src="mike.png" width="500px" height="500px" id="img">
+    <div class="menu-container">
+        <button type="button" class="dots-btn" onclick="toggleMenu()">
+☰ Menu
+</button>
+ <div id="dropdownMenu">
+     <a href="#home">home</a>
+      <a href="#introduction">Introduction</a>
+       <a href="#products">products</a>
+        <a href="#about us">about us</a>
+         <a href="#contact us">contact us</a>
+          <a href="#location">location</a>
+    </div>
+    </div>
+    <h2 id="introduction">introduction</h2>
+            <p>Looking for the best deals on authentic tech? You are in the right place! At <strong>Gadget zone shop</strong>, we stock premium electronics designed to make your life smarter, faster, and easier. Whether you are a student setting up your workspace, a gamer leveling up, or looking to upgrade your home, our expert team is here to help you find the perfect match. Step in or shop online for seamless tech solutions!</p>
+            <br>
+            <h2 id="products">products</h2>
+            <p>we offer different types of products which include:</p>
+            <ol>
+                <li>laptops</li>
+                <img src="hp-elitebook.jpeg" width="250px" height="250px" id="img">
+                <p id="details">Hp Elitebook 830 g6 
+                    Coi5 8gb ram 256ssd 
+                    8th generation </p>
+                <p id="price">price:35000ksh</p>
+               <button type="button" onclick="addToCart('Hp Elitebook 830 g6', 35000)" id="btn"> Add to cart</button>
+                <br><br>
+                <img src="dell-xps-12th.jpeg" width="250px" height="250px" id="img">
+                <p id="details">Dell XPS 13 7390
+                    Coi7 10th Gen (12cpus) 
+                    16gb ram 512ssd touch</p>
+                    <p id="price">price:50000ksh</p>
+                    <button type="button"onclick="addToCart('Dell XPS 13 7390', 50000)" id="btn">Add to cart</button>
+                    <br><br>
+                <img src="dell-latitude.jpeg" width="250px" height="250px" id="img">
+                <p id="details">Dell XPs 13 9320
+                    Coi7 16gb ram 512ssd 
+                    12th generation </p>
+                    <p id="price">price:90000ksh</p>
+                 <button type="button" onclick="addToCart()" id="btn" >Add to cart</button>
+                 <br><br>
+                <img src="dell-xps-10th.jpeg" width="250px" height="250px" id="img">
+                <p id="details">Dell latitude 5300 normal 
+                    Coi5 16gb ram 256ssd 
+                    8th generation </p>
+                    <p id="price">price:30000</p>
+                 <button type="button" onclick="addToCart()" id="btn">Add to cart</button>
+                <li>phones</li>
+                <img src="">
+                <li>headphones</li>
+                <img src="">
+                <li>hoofers</li>
+                <img src="">
+                <li>television</li>
+                <li>smartwatch</li>
+                <li>earpods</li>
+            </ol>
+            <h2 id="contact us">contact us</h2>
+            <p>for any inqueries you can reach to us through:</p>
+            <button onclick=window.location.href="mailto:mikelatvia076@gmail.com">mail us</button>
+            <br><br>
+            <button onclick=window.location.href="tel:0782965323">call us</button>
+            <p>or visit our shop at <strong>MOI AVENUE BAZAAR PLAZA</strong><i> 2nd floor shop number b57</i></p>
+            <h2 id="about us">About us</h2>
+            <p>Welcome to <strong>Gadget zone shop</strong>, your trusted destination for quality electronics and accessories. We are committed to providing genuine products, affordable prices, and excellent customer service.
+                Our shop offers a wide range of electronic devices, accessories, and repair solutions to meet your everyday needs. We believe in quality, reliability, and customer satisfaction.
+
+               Whether you are looking for the latest gadgets, phone accessories, speakers, laptops, or electronic repairs, we are here to serve you with professionalism and honesty.
+
+                Thank you for choosing us — where technology meets trust and affordability.
+              </p> 
+              <h2>location</h2>
+              <p>we are located at <strong>MOI AVENUE BAZAAR PLAZA 2ND FLOOR SHOP B57</strong></p>
+              <a href="https://maps.app.goo.gl/KFGtWaCQEYnqp68n9" id="location">click to view location</a>
+        <br><br><br>
+        <div id="subscribe">
+            <input type="email" id="subscribeemail" placeholder="email eg mike@gmail.com" required>
+            <br>
+            <button type="button" onclick="subscribe()" id="btnsub">subscribe</button>
+        </div>
+    <script src="mike.js"></script>
+</body>
+</html>  

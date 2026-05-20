@@ -1,0 +1,185 @@
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+ body{
+      padding: 20px;
+      background-color: aliceblue;
+      font-family: arial,sans-serif;
+    
+    }
+      
+      #loginpage{
+    width:300px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+     background-image: url(file_0000000013c071fdbb33a6ffcaa5499a.png);
+}
+      #Registerpage{
+        width:200px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+     background-image: url(file_0000000013c071fdbb33a6ffcaa5499a.png);
+      }
+      #OTPpage{
+        width:200px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+     background-image: url(file_0000000013c071fdbb33a6ffcaa5499a.png);
+      }
+    
+
+    .box{
+        width: 100px;
+      
+    }
+
+    button{
+      padding: 0px;
+      margin-left: 50px;
+    
+     
+    }
+#OTPpage{
+    display:none;
+}
+#Registerpage{
+    display:none;
+    background-color: white; 
+}
+#Websitepage{
+    display: none;
+}
+#topcart{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    font-size: 25px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#cartcount{
+    background-color: red;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-size: 15px;
+}
+
+#cartbox{
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    margin-top: 20px;
+}
+.menu-container{
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 100000;
+}
+
+.dots-btn{
+    background-color: darkorange;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+#dropdownMenu{
+    display: none;
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background-color: white;
+    min-width: 180px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 99999;
+    background-color: aqua;
+}
+
+#dropdownMenu a{
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: black;
+    border-bottom: 1px solid #ddd;
+}
+
+#dropdownMenu a:hover{
+    background-color: lightgray;
+}
+
+#dropdownMenu.show{
+    display: block;
+}
+button{
+    font-size: 15px;
+    color: white;
+    background-color:darkorange;
+}
+button:hover{
+    color: black;
+}
+button:active{
+    color: blue;
+}
+h2{
+    color:red;
+}
+h1{
+    color: blue;
+}
+#location{
+    color: blueviolet;
+    border: solid 10px;
+}
+#img{
+   margin-left: 400px;
+   margin-right: auto;
+}
+#products{
+    justify-content: center;
+    justify-items: center;
+}
+
+input:focus{
+    border-color:#007bff;
+    box-shadow:0 0 5px rgba(0,123,255,0.4);
+}
+#fill{
+    color: chartreuse;
+}
+#noacc{
+    color: chartreuse;
+}
+#price{
+    margin-left: 500px;
+}
+#btn{
+    margin-left: 500px;
+}
+#details{
+    margin-left: 400px;
+}
+#Forgotpinpage{
+    display: none;
+}
+#forgot{
+    color: chartreuse;
+}
